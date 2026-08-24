@@ -1,0 +1,41 @@
+producto_id,nombre_producto,categoria_id,precio,costo
+1,Auriculares Bluetooth,1,34302.79,25937.65
+2,Smartwatch,1,17599.64,11726.14
+3,Cargador USB-C,1,56740.9,29722.38
+4,Parlante Portátil,1,49334.28,35795.0
+5,Mouse Inalámbrico,1,23159.53,17454.95
+6,Teclado Mecánico,1,16717.96,9526.88
+7,Power Bank 10000mAh,1,3009.52,2034.9
+8,Webcam HD,1,47170.21,26345.49
+9,Set de Sábanas,2,17566.09,9597.18
+10,Cafetera Eléctrica,2,42528.61,32567.79
+11,Lámpara LED,2,62529.71,32426.95
+12,Organizador Multiuso,2,20547.49,14269.77
+13,Juego de Ollas,2,61442.6,38331.31
+14,Aspiradora Portátil,2,6404.11,4617.09
+15,Remera Algodón,3,62770.39,34052.28
+16,Campera Impermeable,3,63551.61,32478.0
+17,Zapatillas Urbanas,3,47678.18,21912.9
+18,Jean Slim Fit,3,28323.25,15762.84
+19,Buzo Canguro,3,61913.89,33346.78
+20,Pelota de Fútbol,4,62970.7,34606.57
+21,Mancuernas 5kg,4,38196.29,28478.3
+22,Colchoneta Yoga,4,15429.77,9888.03
+23,Botella Térmica,4,6206.95,4111.89
+24,Bicicleta Fija,4,7656.41,4939.06
+25,Crema Hidratante,5,41997.87,25791.69
+26,Perfume 100ml,5,22978.93,15437.06
+27,Kit de Maquillaje,5,24456.09,11412.14
+28,Secador de Pelo,5,48558.93,26273.38
+29,Rompecabezas 500 piezas,6,15012.79,7674.41
+30,Auto a Control Remoto,6,12102.36,7372.7
+31,Muñeca Articulada,6,74273.48,39591.41
+32,Bloques de Construcción,6,43536.99,22721.04
+33,Novela Best Seller,7,67688.24,33871.22
+34,Libro de Cocina,7,13199.69,9932.87
+35,Agenda 2026,7,20498.97,13302.67
+36,Libro Infantil Ilustrado,7,19828.16,9228.33
+37,Alimento Balanceado Perro,8,55694.7,35178.34
+38,Rascador para Gatos,8,43988.68,26562.11
+39,Correa Retráctil,8,62809.97,36667.36
+40,Cama para Mascotas,8,17244.36,11330.33
